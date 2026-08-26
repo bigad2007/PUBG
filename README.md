@@ -1,6 +1,6 @@
 # 🎯 PUBG 맵 가이드 | PUBG Map Guide
 
-> **외국인이 운영하는 배그 서버**의 공식 교육용 PUBG 맵 가이드입니다.  
+> **외거**의 공식 교육용 PUBG 맵 가이드입니다.  
 > Official educational PUBG map guide for a **foreigner-operated BATTLEGROUNDS server**.
 
 ---
@@ -85,7 +85,7 @@ pubg-map-guide/
 
 ## 🌐 서버 소개 | About Our Server
 
-저희는 외국인이 직접 운영하는 배틀그라운드 서버입니다.  
+저희는 외거가하는 배틀그라운드 서버입니다.  
 We are a PUBG server operated by a foreigner.  
 
 누구나 참여 가능하며, 이 가이드는 서버 참여자들이 게임을 더 잘 이해할 수 있도록 만들어졌습니다.  
