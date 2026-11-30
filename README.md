@@ -1,96 +1,122 @@
-# 🎯 PUBG 맵 가이드 | PUBG Map Guide
+<div align="center">
 
-> **외거**의 공식 교육용 PUBG 맵 가이드입니다.  
-> Official educational PUBG map guide for a **foreigner-operated BATTLEGROUNDS server**.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:000000,50:0d0221,100:000000&text=PUBG%20FIELD%20GUIDE&fontSize=44&fontColor=00F5D4&desc=9%20Maps%20%C2%B7%20Weapons%20%C2%B7%20Vehicles%20%C2%B7%20Gear&descAlignY=73&descSize=15&stroke=9B5DE5&strokeWidth=1" alt="PUBG FIELD GUIDE" width="100%" />
+
+# 🎯 PUBG 완전 정복 가이드
+
+**에란겔부터 파라모까지, 맵 9개와 무기·부착물·차량·장비를 한 페이지에 정리한 배그 입문 가이드.**
+
+<a href="https://bigad2007.github.io/PUBG/"><img src="https://img.shields.io/badge/바로_보기-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Live site" /></a>
+<img src="https://img.shields.io/badge/HTML-9B5DE5?style=for-the-badge&logo=html5&logoColor=000000" alt="HTML" />
+<img src="https://img.shields.io/badge/설치-불필요-00F5D4?style=for-the-badge&labelColor=000000" alt="No install" />
+<img src="https://img.shields.io/badge/교육용_가이드-9B5DE5?style=for-the-badge&labelColor=000000" alt="Educational" />
+
+</div>
 
 ---
 
-## 🚀 바로 사용하기 (설치 없음)
+## ✨ 무엇이 들어있나
 
-아래 링크로 바로 접속해서 사용할 수 있어요. 아무것도 설치 안 해도 됩니다.
-
-```
-https://bigad2007.github.io/PUBG/
-```
-
-## 🇰🇷 한국어 안내
-
-### 이 페이지가 무엇인가요?
-
-이 페이지는 배틀그라운드(PUBG)를 처음 접하는 플레이어 또는 저희 서버에 새로 참여하는 분들을 위한 **맵 교육 가이드**입니다.  
-에란겔부터 론도까지, PUBG의 모든 맵에 대한 특징, 크기, 주요 지역, 전투 스타일을 정리했습니다.
-
-### 포함된 내용
-
-| 항목 | 설명 |
+| 섹션 | 내용 |
 |---|---|
-| 🎮 배그 기초 | 블루존, 레드존, 케어패키지, 핫드롭 개념 |
-| 🗺️ 전체 맵 목록 | 9개 맵 카드 (에란겔, 미라마, 산호크, 비켄디, 태이고, 데스톤, 카라킨, 론도, 파라모) |
-| 📋 맵 상세 분석 | 크기, 지형, 특수 시스템, 핫드롭/세이프드롭 위치 |
-| ⚠️ 저작권 안내 | PUBG 공식 에셋 및 이용약관 안내 |
-
-### 맵 이미지 출처
-
-맵 이미지는 PUBG 공식 GitHub 저장소 [`pubg/api-assets`](https://github.com/pubg/api-assets)의 공개 에셋을 사용합니다.  
-사용 시 [PUBG Developer Terms of Service](https://developer.pubg.com/tos)를 준수해야 합니다.
-
-### 저작권 및 이용 안내
-
-- 이 페이지는 **교육 목적**으로 제작되었습니다.
-- **무단 복제, 재배포, 상업적 사용을 금지합니다.**
-- 이 사이트는 Krafton의 공식 사이트가 아닙니다.
-- PUBG: BATTLEGROUNDS © Krafton, Inc.
+| 🎮 기초 개념 | 블루존 · 레드존 · 케어패키지 · 핫드롭 등 처음에 헷갈리는 규칙 |
+| 🗺️ 맵 9개 | 에란겔 · 미라마 · 산호크 · 비켄디 · 태이고 · 데스톤 · 카라킨 · 론도 · 파라모 |
+| 📋 맵 상세 | 6개 맵의 크기 · 지형 · 특수 시스템 · 핫드롭/세이프드롭 |
+| 🔫 무기 | 총기 카드 + 유형별 필터 |
+| 🔧 부착물 | 스코프 · 총구 · 탄창 · 그립 |
+| 🚗 차량 | 이동 수단별 특징 |
+| 🛡️ 방어구 · 회복 · 투척물 | 장비와 소모품 정리 |
 
 ---
 
-## 🇬🇧 English Guide
+## 🧠 페이지가 움직이는 방식
 
-### What is this page?
+정적 페이지지만, 이미지와 필터·라이트박스를 붙여 "읽는 문서"가 아니라 "둘러보는 도감"처럼 동작하도록 만들었습니다.
 
-This is an **educational map guide** for new players or those joining our server for the first time.  
-It covers all PUBG maps from Erangel to Rondo — including terrain features, map sizes, key locations, and combat styles.
-
-### What's included
-
-| Section | Description |
-|---|---|
-| 🎮 PUBG Basics | Blue Zone, Red Zone, Care Package, Hot Drop concepts |
-| 🗺️ All Maps Overview | 9 map cards (Erangel, Miramar, Sanhok, Vikendi, Taego, Deston, Karakin, Rondo, Paramo) |
-| 📋 Detailed Map Analysis | Size, terrain, special systems, hot drop & safe drop locations |
-| ⚠️ Copyright Notice | PUBG official asset & ToS information |
-
-### Map Image Credits
-
-Map images are sourced from the official PUBG GitHub repository [`pubg/api-assets`](https://github.com/pubg/api-assets).  
-All usage must comply with the [PUBG Developer Terms of Service](https://developer.pubg.com/tos).
-
-### Copyright & Usage Notice
-
-- This page was created for **educational purposes only**.
-- **Unauthorized copying, redistribution, or commercial use is strictly prohibited.**
-- This site is **not** an official Krafton website.
-- PUBG: BATTLEGROUNDS © Krafton, Inc.
-
----
-
-## 📁 파일 구조 | File Structure
-
+```mermaid
+flowchart TD
+    A["index.html 로드"] --> B["카드 요소에 스크롤 리빌 예약<br/>IntersectionObserver"]
+    B --> C["화면에 들어오면<br/>opacity 0 → 1 · 아래에서 위로"]
+    A --> D["이미지 요청<br/>jsDelivr CDN"]
+    D --> E{"이미지 로드 성공?"}
+    E -->|"예"| F["표시"]
+    E -->|"아니오"| G["raw.githubusercontent.com 으로 재시도"]
+    G --> H{"성공?"}
+    H -->|"예"| F
+    H -->|"아니오"| I["캐시 버스터 재시도"]
+    I -->|"실패"| J["placehold.co 대체 이미지"]
+    A --> K["유형 필터 탭 클릭"]
+    K --> L["data 속성으로 카드 show/hide"]
+    L --> M["라이트박스 그룹 재구성<br/>보이는 카드만 대상"]
+    A --> N["카드 이미지 클릭"]
+    N --> O["라이트박스 열기<br/>현재 그리드의 보이는 카드들을 그룹으로"]
+    O --> P["← → 로 이동 · ESC 로 닫기"]
 ```
-pubg-map-guide/
-├── pubg-map-guide.html   # 메인 가이드 페이지 | Main guide page
-└── README.md             # 이 파일 | This file
+
+### 구현 포인트
+
+1. **이미지 3단 폴백** — PUBG 공식 에셋 저장소(`pubg/api-assets`)의 이미지를 CDN으로 먼저 불러오고, 실패하면 raw GitHub → 캐시 버스터 → 자리표시자 순서로 넘어갑니다. 한 경로가 막혀도 페이지가 깨지지 않습니다.
+2. **필터와 라이트박스가 연결되어 있습니다** — 필터로 숨긴 카드는 라이트박스 그룹에서도 빠집니다. "경장비만 보기" 상태에서 사진을 넘기면 경장비만 순서대로 나옵니다.
+3. **키보드 지원** — 라이트박스가 열려 있을 때 `←` `→` 이동, `ESC` 닫기.
+4. **스크롤 리빌** — 카드가 처음부터 다 보이지 않고 화면에 들어올 때 나타납니다. 항목이 많은 페이지에서 훨씬 가볍게 느껴집니다.
+
+---
+
+## 🗂️ 구조
+
+```text
+PUBG/
+├── index.html   # 마크업 · 스타일 · 라이트박스 · 필터 · 이미지 폴백 (단일 파일)
+└── README.md
 ```
 
 ---
 
-## 🌐 서버 소개 | About Our Server
+## 🚀 실행
 
-저희는 외거가하는 배틀그라운드 서버입니다.  
-We are a PUBG server operated by a foreigner.  
+```bash
+git clone https://github.com/bigad2007/PUBG.git
+cd PUBG
+python3 -m http.server 8000
+# http://localhost:8000
+```
 
-누구나 참여 가능하며, 이 가이드는 서버 참여자들이 게임을 더 잘 이해할 수 있도록 만들어졌습니다.  
-Anyone is welcome. This guide was created to help server members better understand the game.
+- 설치도 빌드도 없습니다.
+- 이미 배포된 페이지: <https://bigad2007.github.io/PUBG/>
 
 ---
 
-<sub>PUBG: BATTLEGROUNDS © Krafton, Inc. | This is not an official Krafton site.</sub>
+## ⚠️ 저작권 · 출처
+
+- 맵 이미지는 PUBG 공식 저장소 [`pubg/api-assets`](https://github.com/pubg/api-assets)의 공개 에셋을 사용합니다. 사용 시 [PUBG Developer Terms of Service](https://developer.pubg.com/tos)를 따라야 합니다.
+- 이 페이지는 **교육 목적**으로 제작되었습니다. 무단 복제·재배포·상업적 사용을 금합니다.
+- PUBG는 Krafton Inc.의 상표입니다. 이 프로젝트는 Krafton과 무관합니다.
+- 게임 밸런스는 패치마다 바뀝니다. 수치는 참고용으로 보고, 실제 인게임 정보를 함께 확인하세요.
+
+---
+
+<div align="center">
+
+### 🔗 만든 사람
+
+<a href="https://www.youtube.com/@Bigad2007"><img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=FFFFFF" alt="YouTube" /></a>
+<a href="https://discord.gg/bE5fAxyNWj"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord" /></a>
+
+<sub>© 2026 <b>Bigad</b> (비가드) · 교육용 가이드</sub>
+
+</div>
+
+<details>
+<summary><b>🇺🇸 English summary</b></summary>
+
+### PUBG Field Guide
+
+A single-file, no-install guide for new PUBG players: the core concepts (blue zone, red zone, care packages, hot drops), all nine maps with detailed notes on six of them, plus weapons, attachments, vehicles, armor, healing items, and throwables.
+
+**How it works** — cards reveal as they scroll into view (`IntersectionObserver`). Item and vehicle images come from the official `pubg/api-assets` repository through jsDelivr, with a three-step fallback chain (raw GitHub → cache-busted raw → placeholder) so a blocked CDN never breaks the layout. Filter tabs hide cards by `data-*` attributes, and the lightbox is rebuilt from **only the visible cards**, so ← → browsing follows the current filter. `ESC` closes, arrow keys navigate.
+
+**Run** — open `index.html` or the GitHub Pages link; nothing to install.
+
+> Educational fan guide. Map assets belong to PUBG/Krafton and are used under the PUBG Developer Terms of Service. Balance numbers change with patches.
+
+</details>
